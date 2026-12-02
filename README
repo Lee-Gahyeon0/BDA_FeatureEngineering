@@ -1,0 +1,21 @@
+# BDA Feature Engineering
+
+## 프로젝트 소개
+Telco Customer Churn 데이터셋을 활용하여 특성 공학 파이프라인을 구현하고 전처리 전략에 따른 고객 이탈 예측 성능을 비교하는 프로젝트입니다.
+
+## 데이터셋
+- Telco Customer Churn (Kaggle)
+- 데이터 크기: 7,043행 × 21열
+- 예측 대상: Churn (고객 이탈 여부)
+
+## 주요 구현 내용
+- EDA: 결측치, 이상치, 변수 분포, 상관관계 분석
+- 결측치 처리, 범주형 인코딩, 스케일링 비교
+- 파생 변수 생성 및 SelectKBest 변수 선택
+- Logistic Regression 및 Random Forest 성능 비교
+- Pipeline, GridSearchCV, SHAP, Feature Importance 분석
+
+## 실행 방법
+Google Colab에서 이 저장소의 `.ipynb` 파일을 열고 `런타임 → 모두 실행`을 선택합니다.
+
+데이터 출처: https://www.kaggle.com/datasets/blastchar/telco-customer-churn
